@@ -839,8 +839,10 @@ const visibleSpeakerNames = [
   "Naoko Ishii",
   "Mark Gough",
   "Thomas Ward Crowther",
+  "Vera Songwe",
+  "Johan Rockström",
   "Guido Schmidt-Traub",
-
+  "Shin Gonokami",
 ];
 
 // 講演者データを言語に応じて変換する関数
@@ -967,13 +969,13 @@ export default function App() {
             <img
               onClick={() => scrollToSection("hero")}
               className="cursor-pointer h-8 md:h-10 object-contain max-w-[200px] md:max-w-[300px] hidden md:block"
-              src={assetPath("/gcf/title-single.png")}
+              src={assetPath("/gcf/title-single-26.png")}
               alt="Global Commons Forum"
             />
             <img
               onClick={() => scrollToSection("hero")}
               className="cursor-pointer h-10 object-contain max-w-[200px] block md:hidden"
-              src={assetPath("/gcf/title-multi.png")}
+              src={assetPath("/gcf/title-multi-26.png")}
               alt="Global Commons Forum"
             />
           </div>
