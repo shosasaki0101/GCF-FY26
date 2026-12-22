@@ -26,21 +26,22 @@ const sections = [
   { id: "access", name: "アクセス" },
 ];
 
-const showScheduleDetails = false;
+const showScheduleDetails = true;
 const showRegistrationButtons = false;
 
 // タイムラインデータ - SessionInfoコンポーネント内でi18nを使用するため言語分岐不要
 const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
   return [
     {
-      title: "09:00-09:40",
+      title: "09:00–09:15",
       content: (
         <SessionInfo
           title={t.sessions.opening}
+          subtitle={t.sessions.openingSubtitle}
           speakers={[
             {
-              name: "Makoto Gonokami",
-              role: "President, RIKEN",
+              name: "Naoko Ishii",
+              role: "Professor and Director, University of Tokyo",
               color: "text-blue-300",
             },
           ]}
@@ -48,56 +49,29 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
     {
-      title: "09:40-10:20",
-      content: (
-        <SessionInfo
-          title={t.sessions.keynote}
-          subtitle=""
-          speakers={[
-            {
-              name: "Tom Crowther",
-              role: "Professor and founder of Restor",
-              color: "text-white",
-            },
-            {
-              name: "Dominic Waughray",
-              role: "Executive Vice President, WBCSD",
-              color: "text-white",
-            }
-          ]}
-          description=""
-        />
-      ),
-    },
-    {
-      title: "10:10-11:10",
+      title: "09:15–10:15",
       content: (
         <SessionInfo
           title={t.sessions.session1}
           subtitle={t.sessions.session1Subtitle}
           speakers={[
             {
-              name: "Mark Gough",
-              role: "CEO, Capitals Coalition",
+              name: "Elmar Kriegler",
+              role: "Potsdam Institute for Climate Impact Research",
               color: "text-white",
             },
             {
-              name: "Dominic Waughray",
-              role: "Executive Vice President, WBCSD",
+              name: "Constantin Zohner",
+              role: "Center for Global Commons, The University of Tokyo",
               color: "text-white",
             },
             {
-              name: "Hiroyuki Isono",
-              role: "President & CEO, Oji Holdings Corporation",
+              name: "Additional speakers",
+              role: "TBC",
               color: "text-white",
             },
             {
-              name: "Robert Watson",
-              role: "Former Chair of IPBES, online",
-              color: "text-white",
-            },
-            {
-              name: "Moderated by Naoko Ishii",
+              name: "Moderated by Yuya Kajikawa",
               role: "Professor and Director, University of Tokyo",
               color: "text-white",
             }
@@ -107,97 +81,11 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
     {
-      title: "11:25-12:15",
+      title: "10:15-11:15",
       content: (
         <SessionInfo
           title={t.sessions.session2}
           subtitle={t.sessions.session2Subtitle}
-          speakers={[
-            {
-              name: "Vera Songwe",
-              role: "Brookings, online",
-              color: "text-white",
-            },
-            {
-              name: "Lee Howell",
-              role: "Executive Director, Villars Institute",
-              color: "text-white",
-            },
-            {
-              name: "Makoto Haraguchi",
-              role: "MS&AD Insurance Group Holdings, Inc. Fellow",
-              color: "text-white",
-            },
-            {
-              name: "Rong Yu",
-              role: "S&P Global, online",
-              color: "text-white",
-            },
-            {
-              name: "Moderated by Guido Schmidt-Traub",
-              role: "Partner, Systemiq",
-              color: "text-white",
-            },
-          ]}
-          description=""
-        />
-      ),
-    },
-    {
-      title: "12:15-13:15",
-      content: (
-        <SessionInfo
-          title={t.sessions.break}
-          description={t.sessions.breakDescription}
-        />
-      ),
-    },
-    {
-      title: "13:30-14:00",
-      content: (
-        <SessionInfo
-          title={t.sessions.session3}
-          subtitle={t.sessions.session3Subtitle}
-          speakers={[
-            {
-              name: "Dorothy Maseke",
-              role: "Head, African Natural Capital Alliance Secretariat, online",
-              color: "text-white",
-            },
-            {
-              name: "Participants of ANCA Summit",
-              role: "",
-              color: "text-white",
-            },
-            {
-              name: "Moderated by Mark Gough",
-              role: "CEO, Capitals Coalition",
-              color: "text-white",
-            },
-          ]}
-          description=""
-        />
-      ),
-    },
-    {
-      title: "14:00-14:20",
-      content: (
-        <SessionInfo
-          title={t.sessions.specialSession}
-          subtitle={t.sessions.specialSessionSubtitle}
-          speakers={[
-            { name: "Johan Rockstrom", role: "Professor and Director, PIK, online", color: "text-blue-300" },
-          ]}
-          description=""
-        />
-      ),
-    },
-    {
-      title: "14:20-15:20",
-      content: (
-        <SessionInfo
-          title={t.sessions.session4}
-          subtitle={t.sessions.session4Subtitle}
           speakers={[
             {
               name: "Tom Crowther",
@@ -205,23 +93,18 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
               color: "text-white",
             },
             {
-              name: "Keiichi Mochida",
-              role: "CSRS Team Director, RIKEN",
+              name: "RIKEN representatives",
+              role: "TBC",
               color: "text-white",
             },
             {
-              name: "Rishi Kalra",
-              role: "Executive Director and Group CFO, Olam Food Ingredients (ofi)",
+              name: "Additional speakers",
+              role: "TBC",
               color: "text-white",
             },
             {
-              name: "Yasutoshi Miyamoto",
-              role: "Nippon Life Insurance Company",
-              color: "text-white",
-            },
-            {
-              name: "Moderated by Martin Stuchtey",
-              role: "CEO, The Landbanking Group",
+              name: "Moderated by Charles Goddard ",
+              role: "The Economist",
               color: "text-white",
             },
           ]}
@@ -230,30 +113,43 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
     {
-      title: "15:30-16:20",
+      title: "11:15–11:30",
       content: (
         <SessionInfo
-          title={t.sessions.session5}
-          subtitle={t.sessions.session5Subtitle}
+          title={t.sessions.coffeebreak}
+        />
+      ),
+    },
+    {
+      title: "11:30–12:30",
+      content: (
+        <SessionInfo
+          title={t.sessions.session3}
+          subtitle={t.sessions.session3Subtitle}
           speakers={[
             {
-              name: "Hiroaki Kitano",
-              role: "President & CEO at Sony CSL",
+              name: "Christian Heller",
+              role: "Value Balancing Alliance",
               color: "text-white",
             },
             {
-              name: "Thomas C. Schulthess",
-              role: "Professor, ETH Zurich / Director, Swiss National Supercomputing Center",
+              name: "Hiroyuki Isono",
+              role: "President & CEO, Oji Holdings Corporation",
               color: "text-white",
             },
             {
-              name: "Martin Stuchtey",
-              role: "CEO, The Landbanking Group",
+              name: "Guido Schmidt-Traub",
+              role: "Partner, Systemiq Ltd.",
               color: "text-white",
             },
             {
-              name: "Moderated by Satoshi Matsuoka",
-              role: "RIKEN",
+              name: "Dorothy Maseke",
+              role: "TBC",
+              color: "text-white",
+            },
+            {
+              name: "Ma Jun",
+              role: "TBC",
               color: "text-white",
             },
           ]}
@@ -262,15 +158,73 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
     {
-      title: "16:20-16:45",
+      title: "12:15-13:30",
+      content: (
+        <SessionInfo
+          title={t.sessions.break}
+          description={t.sessions.breakDescription}
+        />
+      ),
+    },
+     {
+      title: "13:30–16:00",
+      content: (
+        <SessionInfo
+          title={t.sessions.session4}
+          subtitle={t.sessions.session4Subtitle}
+          speakers={[
+            {
+              name: "Sadanori Ito",
+              role: "METI, Japan",
+              color: "text-white",
+            },
+            {
+              name: "Frederick Teo",
+              role: "CEO, GenZero",
+              color: "text-white",
+            },
+            {
+              name: "Representatives from Thailand",
+              role: " TBC",
+              color: "text-white",
+            },
+            {
+              name: "Representatives from Malaysia",
+              role: "TBC",
+              color: "text-white",
+            },
+            {
+              name: "Vera Songwe",
+              role: "Nonresident Senior Fellow,Brookings",
+              color: "text-white",
+            },
+            {
+              name: "Elmar Kriegler",
+              role: "PIK",
+              color: "text-white",
+            },
+          ]}
+          description=""
+        />
+      ),
+    },
+      {
+      title: "15:00",
+      content: (
+        <SessionInfo
+          title={t.sessions.coffeebreak}
+          description={t.sessions.coffeebreakDescription}
+        />
+      ),
+    },
+    {
+      title: "16:00",
       content: (
         <SessionInfo
           title={t.sessions.closing}
+          subtitle={t.sessions.closingSubtitle}
           speakers={[
-            { name: "Teruo Fujii", role: "President, University of Tokyo", color: "text-blue-300" },
-            { name: "Mahi Patki", role: "Environmental Advocate", color: "text-blue-300" },
-            { name: "Kazuki Tsuda", role: "UTokyo graduate student", color: "text-blue-300" },
-            { name: "Moderated by Ken Fukushi", role: "Dean, IFI, University of Tokyo", color: "text-blue-300" }
+            { name: "Makoto Gonokami", role: "President, RIKEN", color: "text-blue-300" }
           ]}
         />
       ),
@@ -837,9 +791,10 @@ const speakersData = [
 // 誰を表示するかを指定
 const visibleSpeakerNames = [
   "Naoko Ishii",
-  "Mark Gough",
   "Thomas Ward Crowther",
+  "Vera Songwe",
   "Guido Schmidt-Traub",
+  "Shin Gonokami",
 ];
 
 // 講演者データを言語に応じて変換する関数
@@ -966,13 +921,13 @@ export default function App() {
             <img
               onClick={() => scrollToSection("hero")}
               className="cursor-pointer h-8 md:h-10 object-contain max-w-[200px] md:max-w-[300px] hidden md:block"
-              src={assetPath("/gcf/title-single.png")}
+              src={assetPath("/gcf/title-single-26.png")}
               alt="Global Commons Forum"
             />
             <img
               onClick={() => scrollToSection("hero")}
               className="cursor-pointer h-10 object-contain max-w-[200px] block md:hidden"
-              src={assetPath("/gcf/title-multi.png")}
+              src={assetPath("/gcf/title-multi-26.png")}
               alt="Global Commons Forum"
             />
           </div>
