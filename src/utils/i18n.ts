@@ -102,6 +102,7 @@ export interface TranslationData {
   // セッション情報
   sessions: {
     opening: string;
+    openingSubtitle: string;
     keynote: string;
     keynoteSubtitle: string;
     session1: string;
@@ -122,6 +123,9 @@ export interface TranslationData {
     collaboration: string;
     collaborationSubtitle: string;
     collaborationNote: string;
+    coffeebreak: string;
+    coffeebreakDescription: string;
+    closingSubtitle: string;
   };
   
   // 組織名
