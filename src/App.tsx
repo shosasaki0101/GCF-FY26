@@ -1133,7 +1133,7 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
             <div className="bg-[rgba(255,255,255,0.05)] p-8 rounded-sm">
               <h3 className="text-sky-200 mb-2 text-xl">{t.details.dateTime.title}</h3>
-              <p className="text-lg opacity-90 text-justify mb-2">
+              <p className="text-lg opacity-90 text-justify mb-2 whitespace-pre-line">
                 {t.details.dateTime.value}
               </p>
             </div>
