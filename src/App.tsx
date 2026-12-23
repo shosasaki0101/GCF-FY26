@@ -72,7 +72,7 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
             },
             {
               name: "Moderated by Yuya Kajikawa",
-              role: "Professor and Director, University of Tokyo",
+              role: "Professor, University of Tokyo",
               color: "text-white",
             }
           ]}
