@@ -231,7 +231,7 @@ export const jaTranslations: TranslationData = {
   },
   
   sessions: {
-    opening: 'Opening Remarks 基調講演',
+    opening: 'Opening Remarks 開会挨拶',
     openingSubtitle:'Goal of This Year\'s Forum',
     keynote: '基調講演',
     keynoteSubtitle: '',
