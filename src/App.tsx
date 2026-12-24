@@ -158,7 +158,7 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
     {
-      title: "12:15-13:30",
+      title: "12:30-13:30",
       content: (
         <SessionInfo
           title={t.sessions.break}
@@ -292,8 +292,8 @@ const speakersData = [
           "国際的に共有される知的枠組みの構築と実践を目指している。"
     },
     sessions: {
-      en: ["10:10-11:10 Session 1 Capitalizing Nature for Growth and Stability (Moderator)"],
-      ja: ["10:10-11:10 Session 1 Capitalizing Nature for Growth and Stability (モデレーター)"]
+      en: ["9:00–9:15　Opening Remarks"],
+      ja: ["9:00–9:15　Opening Remarks"]
     }
   },
   {
@@ -319,12 +319,10 @@ const speakersData = [
     },
     sessions: {
       en: [
-        "9:40-10:10 Keynote Address", 
-        "14:20-15:20 Session 4 Building Trusted Infrastructure for Nature Positive Economy: Local Actions for Global Commons"
+        "10:15-11:15　Session 2　Closing the Gaps: From Local Actions to Global Systems Change"
       ],
       ja: [
-        "9:40-10:10 Keynote Address", 
-        "14:20-15:20 Session 4 Building Trusted Infrastructure for Nature Positive Economy: Local Actions for Global Commons"
+        "10:15-11:15　Session 2　Closing the Gaps: From Local Actions to Global Systems Change"
       ]
     }
   },
@@ -417,8 +415,8 @@ const speakersData = [
       ja: ""
     },
     sessions: {
-      en: ["11:25-12:15 Session 2 The Fast Track to Nature as an Investable Asset (Moderator)"],
-      ja: ["11:25-12:15 Session 2 The Fast Track to Nature as an Investable Asset (モデレーター)"]
+      en: ["11:30–12:30　Session 3　Nature on the Balance Sheet"],
+      ja: ["11:30–12:30　Session 3　Nature on the Balance Sheet"]
     }
   },
   {
@@ -474,8 +472,8 @@ const speakersData = [
       ja: ""
     },
     sessions: {
-      en: ["11:25-12:15 Session 2 The Fast Track to Nature as an Investable Asset"],
-      ja: ["11:25-12:15 Session 2 The Fast Track to Nature as an Investable Asset"]
+      en: ["13:30–16:00　Session 4　Ways Forward: Transition Pathways in Regional and Global Contexts"],
+      ja: ["13:30–16:00　Session 4　Ways Forward: Transition Pathways in Regional and Global Contexts"]
     }
   },
   {
@@ -588,8 +586,8 @@ const speakersData = [
       ja: ""
     },
     sessions: {
-      en: ["9:30-9:40 Opening"],
-      ja: ["9:30-9:40 Opening"]
+      en: ["16:00　Closing Remarks　Stakeholder Orchestration and the Role of the Commons"],
+      ja: ["16:00　Closing Remarks　Stakeholder Orchestration and the Role of the Commons"]
     }
   },
   {
@@ -787,6 +785,50 @@ const speakersData = [
       ja: ["11:25-12:15 Session 2 The Fast Track to Nature as an Investable Asset"]
     }
   },
+  {
+    name: {
+      en: "Elmar Kriegler",
+      ja: "Elmar Kriegler"
+    },
+    title: {
+      en: "Head of the Research Department \"Transformation Pathways\" at the Potsdam Institute for Climate Impact Research (PIK) and Professor for Integrated Assessment of Climate Change at the University of Potsdam, Germany",
+      ja: "Head of the Research Department \"Transformation Pathways\" at the Potsdam Institute for Climate Impact Research (PIK) and Professor for Integrated Assessment of Climate Change at the University of Potsdam, Germany"
+    },
+    img: "/gcf/speakers/Elmar_Kriegler.jpg",
+    bio: {
+      en: "Elmar Kriegler is Head of the Research Department \"Transformation Pathways\" at the Potsdam Institute for Climate Impact Research (PIK) and Professor for Integrated Assessment of Climate Change at the University of Potsdam, Germany. He graduated in Physics at the University of Freiburg and obtained his Ph.D. in Physics at the University of Potsdam. He was a Marie Curie fellow at Carnegie Mellon University. Elmar held coordinating roles in several international integrated assessment modelling and scenario development projects and is currently serving as co-chair of the Science Panel on the Global Energy Transition, as principle investigator of the EU research project NEWPATHWAYS, and as coordinator of the academic consortium supporting the long-term scenarios of the Network for Greening the Financial System (NGFS). He has been a lead author in the IPCC Fifth and Sixth Assessment Report and the Special Report on 1.5°C Warming and is currently serving as lead author in the IPCC Seventh Assessment Report. He has published over 100 articles in refereed journals and was named Highly Cited Researcher by Clarivate in the years 2018-2026.",
+      ja: "Elmar Kriegler is Head of the Research Department \"Transformation Pathways\" at the Potsdam Institute for Climate Impact Research (PIK) and Professor for Integrated Assessment of Climate Change at the University of Potsdam, Germany. He graduated in Physics at the University of Freiburg and obtained his Ph.D. in Physics at the University of Potsdam. He was a Marie Curie fellow at Carnegie Mellon University. Elmar held coordinating roles in several international integrated assessment modelling and scenario development projects and is currently serving as co-chair of the Science Panel on the Global Energy Transition, as principle investigator of the EU research project NEWPATHWAYS, and as coordinator of the academic consortium supporting the long-term scenarios of the Network for Greening the Financial System (NGFS). He has been a lead author in the IPCC Fifth and Sixth Assessment Report and the Special Report on 1.5°C Warming and is currently serving as lead author in the IPCC Seventh Assessment Report. He has published over 100 articles in refereed journals and was named Highly Cited Researcher by Clarivate in the years 2018-2026."
+    },
+    sessions: {
+      en: ["9:15–10:15　Session 1 Fundamental Reflections and Updates on Planetary Boundaries"],
+      ja: ["13:30–16:00  Session 4 Ways Forward: Transition Pathways in Regional and Global Contexts"]
+    }
+  },
+  {
+    name: {
+      en: "Frederick TEO",
+      ja: "Frederick TEO"
+    },
+    title: {
+      en: "Chief Executive Officer (CEO) GenZero",
+      ja: "Chief Executive Officer (CEO) GenZero"
+    },
+    img: "/gcf/speakers/Frederick_Teo.jpg",
+    bio: {
+      en: "Frederick is the CEO of GenZero. He oversees the strategic direction of the company to achieve both climate impactand sustainable long-term financial returns. \n" +
+          "Prior to his appointment at GenZero, Frederick held various leadership positions in Sustainability, Portfolio Management and Business Continuity Management in his 12 years at Temasek International. As Managing Director of Sustainable Solutions, he established the team and conceived capability programmes in clean energy,urban, and climate and nature solutions. He led key initiatives such as the establishment of Climate Impact X,a global marketplace and exchange for carbon credits, as well as Singapore’s first brownfield distributed district cooling retrofit project in partnership with SP Group. He also worked on value creation projects with some of Temasek’s large portfolio companies like SingTel and Mediacorp, and led corporate governance and stewardship initiatives within the Portfolio Management team. Frederick also took the lead in several community programmes. In 2014, he partnered Temasek Foundation to execute a nationwide delivery of mask kits during a severe haze episode and worked with ST Engineering on the development of the world’s first N95 masks specifically designed for young children.\n" +
+          "rederick serves in multiple sustainability advisory roles, including on the SEforALL Governance Board, the World Economic Forum’s Global Future Council on Climate and Nature Governance, and the IETA Council. He is also a member of the World Cities Summit Knowledge Council, convened by Singapore’s Centre for Liveable Cities, which advances knowledge exchange on liveable and sustainable urban development.\n" +
+          "Frederick holds a MSc in International Relations from the London School of Economics, and a BA and MA in Philosophy, Politics and Economics from Lincoln College,Oxford University.",
+      ja: "Frederick is the CEO of GenZero. He oversees the strategic direction of the company to achieve both climate impactand sustainable long-term financial returns.\n" +
+          "Prior to his appointment at GenZero, Frederick held various leadership positions in Sustainability, Portfolio Management and Business Continuity Management in his 12 years at Temasek International. As Managing Director of Sustainable Solutions, he established the team and conceived capability programmes in clean energy,urban, and climate and nature solutions. He led key initiatives such as the establishment of Climate Impact X,a global marketplace and exchange for carbon credits, as well as Singapore’s first brownfield distributed district cooling retrofit project in partnership with SP Group. He also worked on value creation projects with some of Temasek’s large portfolio companies like SingTel and Mediacorp, and led corporate governance and stewardship initiatives within the Portfolio Management team. Frederick also took the lead in several community programmes. In 2014, he partnered Temasek Foundation to execute a nationwide delivery of mask kits during a severe haze episode and worked with ST Engineering on the development of the world’s first N95 masks specifically designed for young children.\n" +
+          "rederick serves in multiple sustainability advisory roles, including on the SEforALL Governance Board, the World Economic Forum’s Global Future Council on Climate and Nature Governance, and the IETA Council. He is also a member of the World Cities Summit Knowledge Council, convened by Singapore’s Centre for Liveable Cities, which advances knowledge exchange on liveable and sustainable urban development." +
+          "Frederick holds a MSc in International Relations from the London School of Economics, and a BA and MA in Philosophy, Politics and Economics from Lincoln College,Oxford University."
+    },
+    sessions: {
+      en: ["13:30–16:00　Session 4　Ways Forward: Transition Pathways in Regional and Global Contexts"],
+      ja: ["13:30–16:00  Session 4 Ways Forward: Transition Pathways in Regional and Global Contexts"]
+    }
+  },
 ];
 // 誰を表示するかを指定
 const visibleSpeakerNames = [
@@ -795,6 +837,8 @@ const visibleSpeakerNames = [
   "Vera Songwe",
   "Guido Schmidt-Traub",
   "Shin Gonokami",
+  "Elmar Kriegler",
+  "Frederick TEO",
 ];
 
 // 講演者データを言語に応じて変換する関数
