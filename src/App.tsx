@@ -167,7 +167,7 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
      {
-      title: "13:30–16:00",
+      title: "13:30–16:15",
       content: (
         <SessionInfo
           title={t.sessions.session4}
@@ -218,7 +218,7 @@ const getTimelineData = (t: ReturnType<typeof getTranslation>) => {
       ),
     },
     {
-      title: "16:00",
+      title: "16:15–16:30",
       content: (
         <SessionInfo
           title={t.sessions.closing}
